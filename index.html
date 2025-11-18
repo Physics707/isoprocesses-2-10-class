@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Изопроцессы. Презентация</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['system-ui', 'ui-sans-serif', 'Roboto', 'sans-serif'],
+          },
+          colors: {
+            neonBlue: '#38bdf8',
+            neonPurple: '#a855f7',
+            darkBg: '#020617'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background: radial-gradient(circle at top, #0f172a 0, #020617 40%, #000 100%);
+    }
+
+    /* карта слайда */
+    .slide-card {
+      transition: box-shadow 0.35s ease, transform 0.35s ease, border-color 0.35s ease;
+      box-shadow:
+        0 0 0 rgba(56, 189, 248, 0.0),
+        0 0 0 rgba(168, 85, 247, 0.0);
+    }
+
+    .slide-card:hover {
+      transform: translateY(-4px);
+      box-shadow:
+        0 0 18px rgba(56, 189, 248, 0.7),
+        0 0 36px rgba(56, 189, 248, 0.45),
+        0 0 65px rgba(168, 85, 247, 0.45);
+      border-color: rgba(56, 189, 248, 0.9);
+    }
+
+    .fade-in {
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    img {
+      -webkit-user-drag: none;
+      user-select: none;
+      touch-action: manipulation;
+    }
+  </style>
+</head>
+<body class="min-h-screen text-slate-100 font-sans">
+  <header class="w-full border-b border-slate-800/70 bg-slate-950/60 backdrop-blur sticky top-0 z-20">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+      <div>
+        <h1 class="text-xl sm:text-2xl font-semibold tracking-wide text-neonBlue">
+          Газовые законы. Изопроцессы
+        </h1>
+        <p class="text-xs sm:text-sm text-slate-300">
+          Презентация + интерактивные задачи
+        </p>
+      </div>
+      <div class="text-xs sm:text-sm text-right text-slate-400">
+        Учитель физики: Кунгозин Даулет Багдашұлы
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-3 sm:px-4 pb-10 pt-4 space-y-6">
+    <!-- ПОДСКАЗКА ДЛЯ УЧЕНИКА -->
+    <section class="fade-in rounded-2xl border border-slate-700/70 bg-slate-900/60 p-4 sm:p-5 text-sm sm:text-base leading-relaxed">
+      <h2 class="text-lg font-semibold text-neonBlue mb-2">Как пользоваться презентацией</h2>
+      <ul class="list-disc list-inside space-y-1 text-slate-200">
+        <li>Слайды идут <span class="font-semibold">друг за другом</span>, как в PowerPoint.</li>
+        <li>При наведении на слайд он подсвечивается <span class="text-neonBlue font-semibold">неоновым оттенком</span>.</li>
+        <li>На смартфоне можно прокручивать и увеличивать изображения стандартными жестами.</li>
+        <li>В конце находятся задачи по теме. Открывай решения кнопкой <span class="font-semibold">«Показать решение»</span>.</li>
+      </ul>
+    </section>
+
+    <!-- СЛАЙД 1 -->
+    <section class="fade-in slide-card rounded-2xl border border-slate-800 bg-slate-900/70 overflow-hidden">
+      <div class="flex items-center justify-between px-4 pt-3 pb-1 text-xs sm:text-sm text-slate-400">
+        <span class="px-2 py-0.5 rounded-full bg-slate-800/80 border border-slate-700">Слайд 1</span>
+        <span>Изопроцессы</span>
+      </div>
+      <div class="p-3 sm:p-4">
+        <img src="1.JPG" alt="Изопроцессы: изотермический, изохорный, изобарный" class="w-full h-auto rounded-xl" />
+      </div>
+    </section>
+
+    <!-- СЛАЙД 2 -->
+    <section class="fade-in slide-card rounded-2xl border border-slate-800 bg-slate-900/70 overflow-hidden">
+      <div class="flex items-center justify-between px-4 pt-3 pb-1 text-xs sm:text-sm text-slate-400">
+        <span class="px-2 py-0.5 rounded-full bg-slate-800/80 border border-slate-700">Слайд 2</span>
+        <span>Изотермический процесс</span>
+      </div>
+      <div class="p-3 sm:p-4">
+        <img src="2.JPG" alt="Изотермический процесс: pV = const" class="w-full h-auto rounded-xl" />
+      </div>
+    </section>
+
+    <!-- СЛАЙД 3 -->
+    <section class="fade-in slide-card rounded-2xl border border-slate-800 bg-slate-900/70 overflow-hidden">
+      <div class="flex items-center justify-between px-4 pt-3 pb-1 text-xs sm:text-sm text-slate-400">
+        <span class="px-2 py-0.5 rounded-full bg-slate-800/80 border border-slate-700">Слайд 3</span>
+        <span>Изохорный процесс</span>
+      </div>
+      <div class="p-3 sm:p-4">
+        <img src="3.JPG" alt="Изохорный процесс" class="w-full h-auto rounded-xl" />
+      </div>
+    </section>
+
+    <!-- СЛАЙД 4 -->
+    <section class="fade-in slide-card rounded-2xl border border-slate-800 bg-slate-900/70 overflow-hidden">
+      <div class="flex items-center justify-between px-4 pt-3 pb-1 text-xs sm:text-sm text-slate-400">
+        <span class="px-2 py-0.5 rounded-full bg-slate-800/80 border border-slate-700">Слайд 4</span>
+        <span>Изобарный процесс</span>
+      </div>
+      <div class="p-3 sm:p-4">
+        <img src="4.JPG" alt="Изобарный процесс" class="w-full h-auto rounded-xl" />
+      </div>
+    </section>
+
+    <!-- СЛАЙД 5 -->
+    <section class="fade-in slide-card rounded-2xl border border-slate-800 bg-slate-900/70 overflow-hidden">
+      <div class="flex items-center justify-between px-4 pt-3 pb-1 text-xs sm:text-sm text-slate-400">
+        <span class="px-2 py-0.5 rounded-full bg-slate-800/80 border border-slate-700">Слайд 5</span>
+        <span>Комбинация изопроцессов (V–T)</span>
+      </div>
+      <div class="p-3 sm:p-4">
+        <img src="5.png" alt="График процесса в координатах V–T" class="w-full h-auto rounded-xl" />
+      </div>
+    </section>
+
+    <!-- СЛАЙД 6 -->
+    <section class="fade-in slide-card rounded-2xl border border-slate-800 bg-slate-900/70 overflow-hidden">
+      <div class="flex items-center justify-between px-4 pt-3 pb-1 text-xs sm:text-sm text-slate-400">
+        <span class="px-2 py-0.5 rounded-full bg-slate-800/80 border border-slate-700">Слайд 6</span>
+        <span>Тот же процесс (p–V)</span>
+      </div>
+      <div class="p-3 sm:p-4">
+        <img src="6.png" alt="График процесса в координатах p–V" class="w-full h-auto rounded-xl" />
+      </div>
+    </section>
+
+    <!-- СЛАЙД 7 -->
+    <section class="fade-in slide-card rounded-2xl border border-slate-800 bg-slate-900/70 overflow-hidden">
+      <div class="flex items-center justify-between px-4 pt-3 pb-1 text-xs sm:text-sm text-slate-400">
+        <span class="px-2 py-0.5 rounded-full bg-slate-800/80 border border-slate-700">Слайд 7</span>
+        <span>Другой вариант процесса (p–T)</span>
+      </div>
+      <div class="p-3 sm:p-4">
+        <img src="7.png" alt="График процесса в координатах p–T" class="w-full h-auto rounded-xl" />
+      </div>
+    </section>
+
+    <!-- СЛАЙД 8 – ИСХОДНОЕ ИЗОБРАЖЕНИЕ С ЗАДАЧАМИ -->
+    <section class="fade-in slide-card rounded-2xl border border-slate-800 bg-slate-900/70 overflow-hidden">
+      <div class="flex items-center justify-between px-4 pt-3 pb-1 text-xs sm:text-sm text-slate-400">
+        <span class="px-2 py-0.5 rounded-full bg-slate-800/80 border border-slate-700">Слайд 8</span>
+        <span>Текст задач (скан)</span>
+      </div>
+      <div class="p-3 sm:p-4">
+        <img src="8.JPG" alt="Задачи по теме изопроцессы" class="w-full h-auto rounded-xl" />
+      </div>
+    </section>
+
+    <!-- ИНТЕРАКТИВНЫЕ ЗАДАЧИ -->
+    <section class="fade-in rounded-2xl border border-neonBlue/40 bg-slate-900/80 px-4 sm:px-5 py-4 sm:py-5 space-y-4 sm:space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <h2 class="text-lg sm:text-xl font-semibold text-neonBlue">
+          Задачи по теме «Изопроцессы»
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-300">
+          Нажимай на кнопку <span class="font-semibold">«Показать решение»</span>.
+        </p>
+      </div>
+
+      <!-- Задача 1 -->
+      <article class="rounded-2xl border border-slate-700 bg-slate-950/70 p-3 sm:p-4 space-y-3">
+        <h3 class="font-semibold text-base sm:text-lg text-slate-50">
+          Задача 1. Соединение сосудов (изотерма)
+        </h3>
+        <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+          Сосуд, содержащий <span class="font-semibold">10 л</span> воздуха при давлении
+          <span class="font-semibold">p₁ = 1 МПа</span>, соединяют с пустым сосудом
+          вместимостью <span class="font-semibold">4 л</span>. Определите давление,
+          установившееся в сосудах. Процесс изотермический.
+        </p>
+
+        <button
+          class="toggle-solution inline-flex items-center gap-2 px-3 py-1.5 mt-1 rounded-full border border-neonBlue/70 text-xs sm:text-sm font-medium text-neonBlue hover:bg-neonBlue/10 active:scale-95 transition"
+          data-target="solution-1"
+        >
+          Показать решение
+        </button>
+
+        <div id="solution-1" class="solution hidden pt-2 text-sm sm:text-base text-slate-100 leading-relaxed space-y-2">
+          <p class="text-neonBlue font-semibold">Решение</p>
+          <p>
+            Температура постоянна, количество вещества не меняется, значит по закону Бойля–Мариотта:
+          </p>
+          <p class="font-mono text-sm">
+            p₁V₁ = p₂V₂
+          </p>
+          <p>
+            До соединения газа только в первом сосуде:
+            <span class="font-mono text-sm">V₁ = 10 л</span>,
+            <span class="font-mono text-sm">p₁ = 1 МПа</span>.
+            После соединения общий объём
+            <span class="font-mono text-sm">V₂ = 10 л + 4 л = 14 л</span>.
+          </p>
+          <p>
+            Выразим конечное давление:
+          </p>
+          <p class="font-mono text-sm">
+            p₂ = (p₁V₁) / V₂
+          </p>
+          <p class="font-mono text-sm">
+            p₂ = (1 МПа · 10 л) / 14 л ≈ 0,714 МПа
+          </p>
+          <p class="font-semibold">
+            Ответ: p₂ ≈ 0,71 МПа.
+          </p>
+        </div>
+      </article>
+
+      <!-- Задача 2 -->
+      <article class="rounded-2xl border border-slate-700 bg-slate-950/70 p-3 sm:p-4 space-y-3">
+        <h3 class="font-semibold text-base sm:text-lg text-slate-50">
+          Задача 2. Изобарное охлаждение газа
+        </h3>
+        <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+          При температуре <span class="font-semibold">t₁ = 27 °C</span> газ занимает объём
+          <span class="font-semibold">V₁ = 10 л</span>. До какой температуры его следует
+          изобарно охладить, чтобы объём уменьшился на
+          <span class="font-semibold">0,25</span> первоначального объёма?
+        </p>
+
+        <button
+          class="toggle-solution inline-flex items-center gap-2 px-3 py-1.5 mt-1 rounded-full border border-neonBlue/70 text-xs sm:text-sm font-medium text-neonBlue hover:bg-neonBlue/10 active:scale-95 transition"
+          data-target="solution-2"
+        >
+          Показать решение
+        </button>
+
+        <div id="solution-2" class="solution hidden pt-2 text-sm sm:text-base text-slate-100 leading-relaxed space-y-2">
+          <p class="text-neonBlue font-semibold">Решение</p>
+          <p>
+            Процесс изобарный, значит по закону Гей-Люссака:
+          </p>
+          <p class="font-mono text-sm">
+            V / T = const
+          </p>
+          <p>
+            Сначала переведём температуру в кельвины:
+          </p>
+          <p class="font-mono text-sm">
+            T₁ = t₁ + 273 = 27 + 273 = 300 K.
+          </p>
+          <p>
+            Объём должен уменьшиться на 0,25 исходного:
+          </p>
+          <p class="font-mono text-sm">
+            V₂ = V₁ − 0,25·V₁ = 0,75·V₁ = 0,75 · 10 л = 7,5 л.
+          </p>
+          <p>
+            Используем отношение:
+          </p>
+          <p class="font-mono text-sm">
+            V₁ / T₁ = V₂ / T₂  →  T₂ = T₁ · V₂ / V₁.
+          </p>
+          <p class="font-mono text-sm">
+            T₂ = 300 K · 7,5 / 10 = 300 · 0,75 = 225 K.
+          </p>
+          <p>
+            Переведём обратно в градусы Цельсия:
+          </p>
+          <p class="font-mono text-sm">
+            t₂ = T₂ − 273 = 225 − 273 ≈ −48 °C.
+          </p>
+          <p class="font-semibold">
+            Ответ: T₂ ≈ 225 K, t₂ ≈ −48 °C.
+          </p>
+        </div>
+      </article>
+
+      <!-- Задача 3 -->
+      <article class="rounded-2xl border border-slate-700 bg-slate-950/70 p-3 sm:p-4 space-y-3">
+        <h3 class="font-semibold text-base sm:text-lg text-slate-50">
+          Задача 3. Вылет пробки из бутылки
+        </h3>
+        <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+          Давление воздуха внутри плотно закупоренной бутылки при температуре
+          <span class="font-semibold">T₁ = 280 K</span> составляет
+          <span class="font-semibold">p₁ = 100 кПа</span>. На сколько нужно нагреть бутылку,
+          чтобы из неё вылетела пробка, если известно, что для выталкивания пробки
+          требуется сила <span class="font-semibold">F = 10 Н</span>? Сечение пробки
+          <span class="font-semibold">S = 4 см²</span>. Объём бутылки считаем постоянным.
+        </p>
+
+        <button
+          class="toggle-solution inline-flex items-center gap-2 px-3 py-1.5 mt-1 rounded-full border border-neonBlue/70 text-xs sm:text-sm font-medium text-neonBlue hover:bg-neonBlue/10 active:scale-95 transition"
+          data-target="solution-3"
+        >
+          Показать решение
+        </button>
+
+        <div id="solution-3" class="solution hidden pt-2 text-sm sm:text-base text-slate-100 leading-relaxed space-y-2">
+          <p class="text-neonBlue font-semibold">Решение</p>
+          <p>
+            Пробка вылетит, когда избыточное давление газа на неё станет не меньше, чем
+            давление, соответствующее силе F на площади S:
+          </p>
+          <p class="font-mono text-sm">
+            Δp = F / S.
+          </p>
+          <p>
+            Переведём площадь в м²:
+          </p>
+          <p class="font-mono text-sm">
+            S = 4 см² = 4 · 10⁻⁴ м².
+          </p>
+          <p class="font-mono text-sm">
+            Δp = 10 Н / (4 · 10⁻⁴ м²) = 25 000 Па = 25 кПа.
+          </p>
+          <p>
+            Тогда необходимое внутреннее давление:
+          </p>
+          <p class="font-mono text-sm">
+            p₂ = p₁ + Δp = 100 кПа + 25 кПа = 125 кПа.
+          </p>
+          <p>
+            Объём бутылки постоянен, процесс изохорный:
+          </p>
+          <p class="font-mono text-sm">
+            p / T = const → p₁ / T₁ = p₂ / T₂.
+          </p>
+          <p class="font-mono text-sm">
+            T₂ = T₁ · (p₂ / p₁) = 280 K · (125 / 100) = 280 · 1,25 = 350 K.
+          </p>
+          <p>
+            Приращение температуры:
+          </p>
+          <p class="font-mono text-sm">
+            ΔT = T₂ − T₁ = 350 K − 280 K = 70 K.
+          </p>
+          <p class="font-semibold">
+            Ответ: бутылку нужно нагреть примерно на ΔT ≈ 70 K (примерно на 70 °C),
+            до температуры T₂ ≈ 350 K.
+          </p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script type="module">
+    // Переключение решений задач
+    const buttons = document.querySelectorAll('.toggle-solution');
+
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        const id = button.dataset.target;
+        const block = document.getElementById(id);
+        if (!block) return;
+
+        const hidden = block.classList.contains('hidden');
+        document.querySelectorAll('.solution').forEach(s => s.classList.add('hidden'));
+
+        if (hidden) {
+          block.classList.remove('hidden');
+          button.textContent = 'Скрыть решение';
+        } else {
+          block.classList.add('hidden');
+          button.textContent = 'Показать решение';
+        }
+
+        // Обновляем подпись на остальных кнопках
+        buttons.forEach(b => {
+          if (b !== button) b.textContent = 'Показать решение';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
